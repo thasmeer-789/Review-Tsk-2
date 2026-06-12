@@ -1,0 +1,6 @@
+@Review_Tsk_2_HostAddress = http://localhost:5170
+
+GET {{Review_Tsk_2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
